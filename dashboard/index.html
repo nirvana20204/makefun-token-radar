@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Token Launch Radar</title>
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"></span>
+        <div>
+          <h1>Token Launch Radar</h1>
+          <p class="sub" id="sub">pre-token protocols, priced off the market's own multiples</p>
+        </div>
+      </div>
+      <div class="stamp" id="stamp"></div>
+    </header>
+
+    <section class="strip" id="strip"></section>
+
+    <section class="explain">
+      <h2>How a value is derived</h2>
+      <p id="model-line"></p>
+      <p class="fine" id="model-fine"></p>
+    </section>
+
+    <nav class="tabs" id="tabs">
+      <button class="tab on" data-view="board">Pre-token board</button>
+      <button class="tab" data-view="live">What the market pays</button>
+    </nav>
+
+    <section class="controls" id="controls">
+      <input id="q" class="search" type="search" placeholder="search protocol, category or chain" autocomplete="off" />
+      <div class="menu" id="menu-cat">
+        <button class="picker" id="pick-cat">All categories</button>
+        <div class="drawer" id="draw-cat"></div>
+      </div>
+      <div class="menu" id="menu-chain">
+        <button class="picker" id="pick-chain">All chains</button>
+        <div class="drawer" id="draw-chain"></div>
+      </div>
+      <div class="menu" id="menu-sort">
+        <button class="picker" id="pick-sort">Sort: implied value</button>
+        <div class="drawer" id="draw-sort"></div>
+      </div>
+      <button class="toggle" id="watch-only">Watchlist only</button>
+      <span class="count" id="count"></span>
+    </section>
+
+    <main class="layout">
+      <section class="board">
+        <div class="table-head">
+          <span class="c-rank">#</span>
+          <span class="c-name">Protocol</span>
+          <span class="c-cat">Category</span>
+          <span class="c-num">TVL</span>
+          <span class="c-num">7d</span>
+          <span class="c-num">Age</span>
+          <span class="c-num">Multiple</span>
+          <span class="c-num">Implied value</span>
+        </div>
+        <div class="rows" id="rows"></div>
+      </section>
+
+      <aside class="detail" id="detail"></aside>
+    </main>
+
+    <footer class="foot">
+      <p id="foot-line"></p>
+    </footer>
+
+    <script src="../data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
